@@ -1,0 +1,4 @@
+customtkinter>=5.2.2,<6
+ollama>=0.6,<0.7
+pydantic>=2.11,<3
+Pillow>=11,<14

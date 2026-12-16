@@ -4,10 +4,10 @@ The roadmap is a working hypothesis, not a feature contract. Priorities can chan
 
 ## Now — establish the baseline
 
-- [ ] Import a reviewed, self-contained source snapshot of the existing v0.9.0 local prototype.
-- [ ] Exclude private data, settings, model weights, credentials, generated assets, and private project material.
-- [ ] Document supported environments, dependencies and setup; explain how to run offline tests and opt-in local integration tests.
-- [ ] Re-run the regression suite and record actual results, including skipped tests and unverified behavior.
+- [x] Prepare the sanitized v0.9.0 source baseline with the desktop and Blender workers.
+- [x] Exclude personal data, settings, model weights, credentials, generated assets, and private project material.
+- [x] Document setup, dependency ranges, offline tests and the optional Blender smoke test.
+- [x] Re-run the regression suite and real Blender smoke test; document skipped and unverified checks.\n- [ ] Verify a fresh dependency installation and local Windows GUI, Ollama and preview behavior.
 - [ ] Tag a reproducible baseline once installation and tests are verified.
 
 ## Next — learn from actual use
@@ -36,3 +36,4 @@ The roadmap is a working hypothesis, not a feature contract. Priorities can chan
 7. **Checkpoint and review.** Update this roadmap when priorities change. Use version tags/releases for verified checkpoints rather than treating every experiment as a release.
 
 The working tree on the owner's machine and the GitHub version should be reconciled before new work. Pull or fetch first, review uncommitted changes, and never overwrite local work or publish private files silently. Keep `main` as the default branch and retain feature-branch history when integrating changes.
+

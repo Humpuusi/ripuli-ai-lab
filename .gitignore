@@ -1,0 +1,32 @@
+# Python and local environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+# Local sessions, reports and generated outputs
+desktop_app/data/
+desktop_app/reports/
+blender_worker/outputs/
+blender_worker/nature_outputs/
+blender_worker/scene_outputs/
+knowledge_base/
+*.log
+*.blend
+*.blend1
+*.glb
+*.gguf
+*.safetensors
+models/
+*.zip
+# Local IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Unreviewed legacy experiments
+experiments/
